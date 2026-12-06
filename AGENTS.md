@@ -10,7 +10,7 @@ The starting point for a new Totative repository: gitleaks hooks, Dependabot, Co
 
 ## Gate
 
-`gate` runs gitleaks (skipped in CI). `bunx --bun markdownlint-cli2 '**/*.md'` for Markdown.
+`gate` runs gitleaks (skipped in CI) and `bunx --bun markdownlint-cli2 '**/*.md'`, both from `.gate.toml`.
 
 ## Invariants
 
@@ -18,4 +18,3 @@ The starting point for a new Totative repository: gitleaks hooks, Dependabot, Co
 - This `AGENTS.md` describes the template, so a repo made from it rewrites this file for itself.
 - No `SECURITY.md` or `CONTRIBUTING.md`: the org defaults in `Totative/.github` apply.
 - When `release-source.yml` changes in `Totative/.github`, bump the SHA pin in `release.yml` here.
-- Workflow actions are pinned to a full commit SHA.
