@@ -1,11 +1,11 @@
 # AGENTS.md
 
-The starting point for a new Totative repository: gitleaks hooks, Dependabot, CodeQL, dependency review, Scorecard and an attested release workflow. It is a GitHub template repo, so everything here is copied into each new repo.
+The starting point for a new Totative repository: gitleaks hooks, CodeQL, dependency review, Scorecard and an attested release workflow. It is a GitHub template repo, so everything here is copied into each new repo.
 
 ## Layout
 
 - `.github/workflows/release.yml`: on a `v*` tag, calls `Totative/.github/.github/workflows/release-source.yml` by commit SHA, so the SLSA Build L3 provenance names that file as the signer.
-- `.github/workflows/codeql.yml`, `dependency-review.yml`, `scorecard.yml`, `.github/dependabot.yml`, `.github/CODEOWNERS`.
+- `.github/workflows/codeql.yml`, `dependency-review.yml`, `scorecard.yml`, `.github/CODEOWNERS`.
 - `lefthook.yml`, `.gitleaks.toml`, `.gate.toml`, `.markdownlint-cli2.jsonc`, `LICENSE` (Apache-2.0), `README.md`.
 
 ## Gate

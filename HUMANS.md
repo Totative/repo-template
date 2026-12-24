@@ -8,7 +8,7 @@ Checklist after GitHub creates a repository from this template. Replace this fil
 lefthook install
 ```
 
-1. Add the repository's languages to the matrix in `.github/workflows/codeql.yml`, and its package ecosystems to `.github/dependabot.yml`.
+1. Add the repository's languages to the matrix in `.github/workflows/codeql.yml`.
 2. Replace `README.md`.
 3. If the repository goes public, an org owner adds the `default-branch` ruleset.
 4. Cut the first release with `git tag -s vX.Y.Z && git push origin vX.Y.Z`.
