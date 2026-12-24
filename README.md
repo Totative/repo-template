@@ -10,7 +10,7 @@
 
 ---
 
-GitHub template for a new Totative repository. Create the repo from this template, then follow Quick start so lefthook, Dependabot, CodeQL, dependency review, Scorecard, and the attested `v*` release workflow are in place before you write project docs.
+GitHub template for a new Totative repository. Create the repo from this template, then follow Quick start so lefthook, CodeQL, dependency review, Scorecard, and the attested `v*` release workflow are in place before you write project docs.
 
 This file is the checklist. Replace it once the new repository has its own description. Org-level `SECURITY.md` and `CONTRIBUTING.md` apply, so neither file lives here.
 
@@ -25,7 +25,7 @@ lefthook install
 ## Highlights
 
 - Lefthook plus gitleaks on commit
-- Dependabot, CodeQL, dependency-review, and Scorecard workflows
+- CodeQL, dependency-review, and Scorecard workflows
 - Attested source release from a signed `v*` tag
 
 ## Documentation
